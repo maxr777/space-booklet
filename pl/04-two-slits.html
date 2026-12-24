@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<title>Jedna cząstka, dwie szczeliny</title>
+<meta name="description" content="Kiedy idziesz z kanapy do lodówki, wybierasz jedną drogę. Elektrony chyba się tej zasady nie trzymają, a żeby je na tym przyłapać, wystarczy ściana z dwiema szczelinami.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="../sky.css">
+</head>
+<body>
+<canvas id="sky" role="img" aria-label="Rozgwieżdżone niebo, które układa się w to, o czym mówi tekst."></canvas>
+<p id="clock" aria-hidden="true"></p>
+
+<main id="text" tabindex="0">
+
+<section id="top" data-part="2" data-scene="sky" class="title">
+	<p class="part"><a href="index.html">Spis treści</a> <span>Rozdział 4</span> <a class="lang" lang="en" href="../04-two-slits.html">English</a></p>
+	<h1>Jedna cząstka, dwie szczeliny</h1>
+	<p class="lead">Kiedy idziesz z kanapy do lodówki, wybierasz jedną drogę. Elektrony chyba się tej zasady nie trzymają, a żeby je na tym przyłapać, wystarczy ściana z dwiema szczelinami.</p>
+</section>
+
+<section id="start-with-something-normal" data-scene="balls" data-n="160">
+	<h2>Zacznijmy od czegoś normalnego</h2>
+	<p>Mamy ścianę z dwiema szczelinami, a za nią ekran. Na obrazku patrzysz na ścianę z góry, a ekran jest odchylony, żeby było widać jego powierzchnię. Stoisz na dole i rzucasz w ścianę mokrymi piłkami tenisowymi, niezbyt celnie.</p>
+	<p>Większość się odbija. Kilka przelatuje i zostawia na ekranie mokry ślad, a po jakimś czasie robią się z tego dwa paski, po jednym na szczelinę. Każda piłka przeleciała przez jedną albo przez drugą i nie robiło jej różnicy, że obok jest jeszcze jedna.</p>
+</section>
+
+<section id="now-do-it-with-electrons" data-scene="both" data-n="1">
+	<h2>A teraz z elektronami</h2>
+	<p>Elektrony to maleńkie cząstki, które płyną w przewodzie, kiedy włączasz lampę. Zamień na nie piłki, odpowiednio zmniejsz szczeliny i wystrzel jeden.</p>
+	<p>Zostawia na ekranie jedną kropkę, tak jak piłka. Nigdy nie wychodzi smuga ani dwie połówki kropki w różnych miejscach, więc na razie można spokojnie uznać, że elektron to po prostu bardzo mała piłka tenisowa.</p>
+	<p><button data-fire="1">Wystrzel następny</button></p>
+	<p>Wystrzel jeszcze parę, jeśli masz ochotę, a potem spróbuj zgadnąć, jak ekran będzie wyglądał po kilku tysiącach.</p>
+</section>
+
+<section id="too-many-stripes" data-scene="both" data-n="3400">
+	<h2>Za dużo pasków</h2>
+	<p>Wychodzi cały rząd pasków, a między nimi przerwy, w które prawie nic nie trafia. Dwie szczeliny powinny dać dwa paski, więc dzieje się coś dziwnego.</p>
+	<p>Takie wzory spotyka się gdzie indziej, a konkretnie przy falach. Wyobraź sobie, że wrzucasz do stawu dwa kamienie, jeden obok drugiego. Kręgi na wodzie wchodzą na siebie. Tam, gdzie spotykają się dwa grzbiety, woda podnosi się wyjątkowo wysoko. Tam, gdzie grzbiet trafia na dolinę, znoszą się nawzajem i woda prawie się nie rusza. Gdyby w poprzek stawu ułożyć rząd korków, jedne skakałyby jak szalone, a te pomiędzy nimi stałyby niemal nieruchomo.</p>
+	<p>Nasze dwie szczeliny to dwa kamienie, a paski to miejsca, w których korki skaczą. Wygląda więc na to, że przez obie szczeliny przechodzi coś falującego i po drugiej stronie nakłada się na siebie.</p>
+	<p>Tyle że wystrzeliwaliśmy elektrony pojedynczo. W stawie jest mnóstwo wody i cała na siebie napiera. Tutaj każdy elektron miał całe miejsce dla siebie, zrobił swoją jedną kropkę i było po nim, zanim ruszył następny. Mimo to kropki układają się we wzór, który ma sens tylko wtedy, gdy za każdym razem w grze były obie szczeliny.</p>
+	<p class="note">Ktoś naprawdę to zrobił. W 1989 roku zespół z firmy Hitachi wystrzeliwał elektrony tak rzadko, że w urządzeniu nigdy nie było dwóch naraz. Po 20 minutach było około 60 000 kropek i układały się w paski. Wiązkę rozdzielał tam cienki naładowany drut, który działa tak samo jak dwie szczeliny.</p>
+</section>
+
+<section id="block-one-of-the-slits" data-scene="covered" data-n="3400">
+	<h2>Zasłoń jedną szczelinę</h2>
+	<p>Tu robi się naprawdę dziwnie. Wybierz jedną z przerw między paskami, w którą prawie nic nie trafiało, i zasłoń jedną szczelinę. W przerwie zaczną się pojawiać elektrony.</p>
+	<p><button data-to="both">Odsłoń</button> <button data-to="covered">Zasłoń</button></p>
+	<p>Wyobraź sobie bar z dwojgiem drzwi i stolik w środku, który zawsze stoi pusty. Zamykasz jedne drzwi na klucz i nagle ktoś zaczyna przy tym stoliku siadać. Każdemu gościowi do wejścia wystarczą jedne drzwi, więc chciałoby się wiedzieć, co miały z tym wspólnego te drugie.</p>
+	<p>Ze stawem wszystko się zgadza, bo ten stolik to miejsce, w którym dwa kręgi fal się znoszą. Kiedy zabierzesz jeden kamień, nie ma już się z czym znosić. Trudniej to pogodzić z elektronem, który zawsze robi tylko jedną kropkę.</p>
+</section>
+
+<section id="try-to-catch-it" data-scene="watched" data-n="3400">
+	<h2>Spróbuj go przyłapać</h2>
+	<p>W następnym kroku aż się prosi, żeby przy każdej szczelinie ustawić detektor i sprawdzić, którędy elektron przechodzi. To się udaje. Zawsze znajdujesz go przy jednej szczelinie i nigdy po połowie przy każdej. Spójrz jednak przy okazji na ekran, bo paski zniknęły.</p>
+	<p><button data-to="both">Zabierz detektory</button> <button data-to="watched">Ustaw je z powrotem</button></p>
+	<p>Kusi, żeby powiedzieć, że elektron wie, że ktoś go obserwuje, ale nikt nie musi patrzeć. Wystarczyłaby zabłąkana cząsteczka powietrza, którą elektron po drodze potrącił, bo takie potrącenie jest śladem po tym, którędy szedł. Kiedy taki ślad gdziekolwiek powstanie, paski znikają, nawet jeśli nikt go nigdy nie odczyta.</p>
+</section>
+
+<section id="so-whats-going-on" data-scene="both" data-n="3400">
+	<h2>Więc co tu się dzieje?</h2>
+	<p>Najlepsza teoria, jaką mamy, mówi, że przez obie szczeliny przechodzi fala. Mówi ona, jaką masz szansę znaleźć elektron w danym miejscu, trochę jak mapa pogody z prawdopodobieństwem deszczu. Tam, gdzie dwie części fali się dodają, najpewniej trafi się kropka, a tam, gdzie się znoszą, nie ma na nią szans.</p>
+	<p>Mapa pogody pomaga jednak tylko do pewnego stopnia. Prawdziwy deszcz albo pada, albo nie, niezależnie od tego, czy wyjrzysz przez okno, a mapa to tylko najlepsze przypuszczenie. W przypadku elektronu nikt nie wie, czy pod spodem kryje się jakaś prawdziwa odpowiedź. Fizycy od jakichś stu lat spierają się o to, co elektron robi, zanim trafi w ekran, i wciąż nie skończyli.</p>
+	<h3>Czego nie widać na obrazku</h3>
+	<p>Fale są tu po to, żeby łatwiej było złapać, o co chodzi. Nikt ich nigdy nie sfotografował, a kropki to wszystko, co naprawdę da się zobaczyć. Całość jest też ściśnięta, żeby zmieściła się na twoim ekranie, bo prawdziwe szczeliny są o wiele za małe, żeby je dostrzec, a prawdziwy ekran stoi dużo dalej. Kiedy mówi się, że elektron przechodzi przez obie szczeliny, chodzi o falę, bo nikt nigdy nie znalazł jednego elektronu w dwóch miejscach. Prawdziwa jest za to matematyka, która decyduje, gdzie wypadnie każda kropka.</p>
+</section>
+
+<nav id="next">
+	<p class="part">Dalej, rozdział 5</p>
+	<a class="on" href="05-blurry.html">Wszechświat jest rozmyty</a>
+	<p class="note"><a href="03-falling.html">Poprzedni rozdział</a> <a href="index.html">Spis treści</a></p>
+</nav>
+
+</main>
+<script src="../scenes.js"></script>
+<script src="../sky.js"></script>
+<script src="../sound.js"></script>
+</body>
+</html>

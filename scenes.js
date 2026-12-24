@@ -176,7 +176,7 @@ function makeScenes({ N, a, b, c, d, put, rest, landings }) {
 		rest(i, t, 0.25);
 	};
 	game.over = (g, s, X, Y) => { g.fillStyle = '#ebe8e0'; g.font = '16px Literata, Georgia, serif'; g.textAlign = 'left'; g.fillText('75%', X(0.68), Y(0.9 - 0.75*1.7) - 9); };
-	game.status = s => { const n = played(s); return n ? `${won[n]} / ${n.toLocaleString('en')}  ·  ${Math.round(won[n]/n*100)}%` : ''; };
+	game.status = s => { const n = played(s); return n ? `${won[n]} / ${n.toLocaleString(document.documentElement.lang)}  ·  ${Math.round(won[n]/n*100)}%` : ''; };
 	S.game = (i, t, s) => game(i, t, s); S.gameq = (i, t, s) => game(i, t, s);
 	Object.assign(S.game, { start: deal(0.75), over: game.over, status: game.status });
 	Object.assign(S.gameq, { start: deal(0.8536), over: game.over, status: game.status });

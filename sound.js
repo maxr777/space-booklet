@@ -18,7 +18,7 @@
 	let ctx = null, master, wet, hum = [], timer = 0, on = false, last = -1;
 
 	const button = document.createElement('button');
-	const label = () => { button.textContent = pl ? (on ? 'Dźwięk włączony' : 'Dźwięk wyłączony') : (on ? 'Sound on' : 'Sound off'); };
+	const label = () => { button.textContent = pl ? (on ? 'Dźwięk wł.' : 'Dźwięk wył.') : (on ? 'Sound on' : 'Sound off'); };
 	button.id = 'sound'; label(); document.body.append(button);
 
 	const part = () => PARTS[+document.getElementById('top')?.dataset.part || 0];

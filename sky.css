@@ -15,6 +15,7 @@ h1, h2, h3, p { margin: 0; }
 h1 { font-size: clamp(38px, 5.2vw, 66px); line-height: 1.04; font-weight: 500; letter-spacing: -.02em; text-wrap: balance; }
 h2 { font-size: 30px; line-height: 1.15; font-weight: 500; margin-bottom: 16px; }
 h3 { font-size: 20px; line-height: 1.3; font-weight: 600; margin: 28px 0 8px; }
+html[lang=pl] h1 { font-size: clamp(33px, 4.1vw, 53px); } /* Polish has longer words */
 p + p { margin-top: 1em; }
 .title { min-height: 100vh; display: flex; flex-direction: column; justify-content: center; padding-top: 0; }
 .far { padding-top: 110vh; } /* room for the big changes to play out as you scroll */
@@ -24,7 +25,6 @@ a { color: inherit; text-decoration-color: #ffc98a80; text-underline-offset: .2e
 a:hover { text-decoration-color: var(--warm); }
 .part a, .note a { display: inline-block; padding: 10px 0; }
 .part > * + *, .note a + a { margin-left: 18px; }
-.lang { display: none !important; } /* shown once the Polish pages exist */
 nav { width: 40vw; max-width: 540px; padding-top: 26vh; }
 nav .on { display: block; font-size: 30px; line-height: 1.2; font-weight: 500; padding: 4px 0 20px; text-wrap: balance; }
 .title .on { display: inline-block; margin-top: 24px; font-size: 21px; padding: 10px 0; }
@@ -51,6 +51,7 @@ button:focus-visible, a:focus-visible { outline: 2px solid var(--warm); outline-
 	body { font-size: 18px; }
 	#text { padding-block: 0 22vh; mask-image: linear-gradient(transparent 43%, #000 51%); -webkit-mask-image: linear-gradient(transparent 43%, #000 51%); }
 	section, nav { width: auto; max-width: 600px; margin-inline: auto; padding-top: 40vh; }
+	section { scroll-margin-top: 14vh; } /* a link to a section shows its heading below the fade */
 	.far { padding-top: 100vh; }
 	.title { min-height: 100vh; justify-content: flex-start; padding-top: 53vh; }
 	.title .on { margin-top: 10px; }

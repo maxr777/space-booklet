@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<title>Splątanie, czyli test, którego zdrowy rozsądek nie zdaje</title>
+<meta name="description" content="Jest prosta gra, w której dwie osoby mogą wygrać najwyżej trzy razy na cztery, choćby były nie wiem jak sprytne. Jeśli mają do dyspozycji parę odpowiednich cząstek, wygrywają częściej. Sprawdzono to i działa.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="../sky.css">
+</head>
+<body>
+<canvas id="sky" role="img" aria-label="Rozgwieżdżone niebo, które układa się w to, o czym mówi tekst."></canvas>
+<p id="clock" aria-hidden="true"></p>
+
+<main id="text" tabindex="0">
+
+<section id="top" data-part="2" data-scene="sky" class="title">
+	<p class="part"><a href="index.html">Spis treści</a> <span>Rozdział 6</span> <a class="lang" lang="en" href="../06-entanglement.html">English</a></p>
+	<h1>Splątanie, czyli test, którego zdrowy rozsądek nie zdaje</h1>
+	<p class="lead">Jest prosta gra, w której dwie osoby mogą wygrać najwyżej trzy razy na cztery, choćby były nie wiem jak sprytne. Jeśli mają do dyspozycji parę odpowiednich cząstek, wygrywają częściej. Sprawdzono to i działa.</p>
+</section>
+
+<section id="the-rules" data-scene="game">
+	<h2>Zasady</h2>
+	<p>Dwoje znajomych, powiedzmy Ania i Bartek, siada w osobnych pokojach i nie może ze sobą rozmawiać. Sędzia rzuca dla każdego z nich monetą i każdemu pokazuje tylko jego wynik. Potem oboje muszą odpowiedzieć „tak” albo „nie”.</p>
+	<p>Wygrywają, jeśli ich odpowiedzi są takie same, z jednym wyjątkiem. Kiedy na obu monetach wypadł orzeł, wygrywają, jeśli odpowiedzi są różne. Wcześniej mogą się umawiać, ile chcą, ale kiedy gra się zacznie, każde z nich jest zdane na siebie.</p>
+</section>
+
+<section id="the-best-plan-there-is" data-scene="game">
+	<h2>Najlepszy możliwy plan</h2>
+	<p>Całkiem niezły plan jest taki, żeby oboje zawsze mówili „tak”. Odpowiedzi będą zawsze takie same, a to wystarcza w trzech przypadkach na cztery. Przegrają tylko wtedy, gdy wypadną dwa orły. To daje 75%.</p>
+	<p><button data-to="game">Zagraj 1000 rund z planem</button> <button data-to="gameq">Zagraj ze splątanymi cząstkami</button></p>
+	<p>Można próbować to poprawić, ale się nie uda. Cokolwiek ustalą wcześniej, przynajmniej jeden z czterech układów monet będzie przeciwko nim. Nie pomogą ukryte karteczki ani rzucanie własnymi monetami. Granica 75% wynika tylko z dwóch założeń. Pierwsze mówi, że o odpowiedziach decyduje to, co każde z nich wniosło do pokoju. Drugie, że nic, co dzieje się w jednym pokoju, nie zdąży wpłynąć na drugi.</p>
+</section>
+
+<section id="now-give-them-each-a-particle" data-scene="gameq">
+	<h2>A teraz daj każdemu po cząstce</h2>
+	<p>Przed grą Ania i Bartek przygotowują razem parę cząstek w szczególnym wspólnym stanie i każde zabiera jedną ze sobą. To się nazywa splątanie (po angielsku entanglement). W trakcie gry każde mierzy swoją cząstkę w sposób zależny od własnej monety i odpowiada tym, co wyszło.</p>
+	<p><button data-to="gameq">Zagraj kolejne 1000 rund</button> <button data-to="game">Wróć do planu</button></p>
+	<p>Teraz wygrywają w około 85% przypadków. Między pokojami nic nie przeszło, a każda odpowiedź z osobna wygląda jak rzut monetą. Po prostu oba zestawy odpowiedzi zgadzają się ze sobą częściej, niż pozwala jakikolwiek plan.</p>
+</section>
+
+<section id="why-thats-so-hard-to-swallow" data-scene="pair">
+	<h2>Dlaczego tak trudno to przełknąć</h2>
+	<p>Najprościej byłoby uznać, że cząstki umówiły się co do odpowiedzi, kiedy powstawały. Jeśli włożysz do dwóch pudełek po jednej rękawiczce z pary i wyślesz je do różnych krajów, to po otwarciu jednego od razu wiadomo, co jest w drugim, i nikogo to nie dziwi. Einstein był właściwie pewien, że ze splątaniem będzie podobnie.</p>
+	<p>W latach sześćdziesiątych John Bell udowodnił, że tak być nie może. Rękawiczki to plan ustalony z góry, a plan nie przeskoczy 75%. Trzeba więc zrezygnować przynajmniej z jednego z tych dwóch rozsądnych założeń. Albo wyniki nie są ustalone, dopóki się ich nie zmierzy, albo coś w tych dwóch cząstkach jest połączone w sposób, który nic sobie nie robi z odległości.</p>
+	<p>Doświadczenia robi się dziś niezwykle starannie. W 2015 roku zespół z Delft umieścił obie połówki 1,3 kilometra od siebie i mierzył tak szybko, że nawet światło nie zdążyłoby przenieść między nimi wiadomości. Zdrowy rozsądek i tak przegrał.</p>
+</section>
+
+<section id="can-you-send-messages-with-it" data-scene="pair">
+	<h2>Czy da się tym wysyłać wiadomości?</h2>
+	<p>Nie, a szkoda, bo bardzo by się to przydało. Ania widzi przypadkowy ciąg „tak” i „nie” bez względu na to, co robi Bartek. Wzór wychodzi na jaw dopiero wtedy, gdy się potem spotkają i porównają notatki, a do tego ktoś musi przyjechać albo zadzwonić. Jeśli istnieje jakieś połączenie, które nie zważa na odległość, to Wszechświat zadbał o to, żeby nikt nie mógł nim niczego powiedzieć.</p>
+</section>
+
+<section id="what-the-picture-leaves-out" data-scene="sky">
+	<h2>Czego nie widać na obrazku</h2>
+	<p>Rundy na obrazku są losowane z szansami, jakie daje teoria kwantowa, czyli około 85,4%. W twoim telefonie nie trwa żaden prawdziwy eksperyment. W prawdziwych trzeba się też zmagać z gubiącymi się cząstkami i szumem w detektorach, więc wynik jest trochę niższy od idealnego, ale wciąż lepszy niż przy jakimkolwiek planie.</p>
+</section>
+
+<nav id="next">
+	<p class="part">Dalej, rozdział 7</p>
+	<a class="on" href="07-interpretations.html">Więc co się właściwie dzieje?</a>
+	<p class="note"><a href="05-blurry.html">Poprzedni rozdział</a> <a href="index.html">Spis treści</a></p>
+</nav>
+
+</main>
+<script src="../scenes.js"></script>
+<script src="../sky.js"></script>
+<script src="../sound.js"></script>
+</body>
+</html>

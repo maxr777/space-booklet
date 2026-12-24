@@ -387,16 +387,31 @@
 	function ageLabel(p, q, u) {
 		const least = 3e-8; // a second, in years
 		const y = q < p ? p*(1 - u)**4 : Math.exp(Math.log(Math.max(p, least))*(1 - u) + Math.log(Math.max(q, least))*u);
-		const round = v => +v.toPrecision(v < 10 ? 1 : 2), say = (v, one, many) => { v = round(v); return `${v.toLocaleString('en')} ${v === 1 ? one : many} in`; };
-		if (y < 6e-8 || (q < p && y < 100)) return 'the beginning';
-		if (y < 1.9e-6) return say(y*3.156e7, 'second', 'seconds');
-		if (y < 1.1e-4) return say(y*5.26e5, 'minute', 'minutes');
-		if (y < 2.7e-3) return say(y*8766, 'hour', 'hours');
-		if (y < 1) return say(y*365.25, 'day', 'days');
-		if (y < 1e6) return say(y, 'year', 'years');
-		if (y < 1e9) return say(y/1e6, 'million years', 'million years');
-		if (y > 13.7e9) return '13.8 billion years in';
-		return `${+(y/1e9).toFixed(1)} billion years in`;
+		const round = v => +v.toPrecision(v < 10 ? 1 : 2);
+		if (y < 6e-8 || (q < p && y < 100)) return POLISH ? 'początek' : 'the beginning';
+		if (y < 1.9e-6) return inWords(round(y*3.156e7), 'second');
+		if (y < 1.1e-4) return inWords(round(y*5.26e5), 'minute');
+		if (y < 2.7e-3) return inWords(round(y*8766), 'hour');
+		if (y < 1) return inWords(round(y*365.25), 'day');
+		if (y < 1e6) return inWords(round(y), 'year');
+		if (y < 1e9) return inWords(round(y/1e6), 'million');
+		return inWords(y > 13.7e9 ? 13.8 : +(y/1e9).toFixed(1), 'billion');
+	}
+
+	// Polish has separate words for one, for a few (2 to 4, 22 to 24...), for many, and for fractions.
+	const POLISH = document.documentElement.lang === 'pl';
+	const WORDS = POLISH ? {
+		second: ['sekunda', 'sekundy', 'sekund'], minute: ['minuta', 'minuty', 'minut'], hour: ['godzina', 'godziny', 'godzin'],
+		day: ['dzień', 'dni', 'dni'], year: ['rok', 'lata', 'lat'], million: ['milion lat', 'miliony lat', 'milionów lat'], billion: ['miliard lat', 'miliardy lat', 'miliardów lat', 'miliarda lat'],
+	} : {
+		second: ['second', 'seconds'], minute: ['minute', 'minutes'], hour: ['hour', 'hours'], day: ['day', 'days'], year: ['year', 'years'],
+		million: ['million years', 'million years'], billion: ['billion years', 'billion years'],
+	};
+	function inWords(v, unit) {
+		const w = WORDS[unit], n = v.toLocaleString(POLISH ? 'pl' : 'en');
+		if (!POLISH) return `${n} ${w[v === 1 ? 0 : 1]} in`;
+		const ten = v % 10, few = ten > 1 && ten < 5 && !(v % 100 > 11 && v % 100 < 15);
+		return `wiek: ${n} ${v % 1 ? w[3] : v === 1 ? w[0] : few ? w[1] : w[2]}`;
 	}
 
 	function press() { for (const b of document.querySelectorAll('[data-to]')) b.setAttribute('aria-pressed', b.dataset.to === scene); }

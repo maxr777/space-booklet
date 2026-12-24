@@ -9,7 +9,8 @@ Max's friends: curious adults with no physics background, at home on phones and 
 ## Status
 
 - The whole book is written in English: 26 chapters, an epilogue and a contents page, all with their sky scenes.
-- **Next:** Max reads all of it and sends one big list of changes. Make those, then write the Polish version (see below).
+- Max skimmed the English and liked it. The Polish version is written too, and nobody but Claude has read it yet.
+- **Next:** whatever Max and the friends who read it want changed, in either language.
 - **Open:** the book's name. "Stranger than it looks" on the cover is a placeholder by Claude. Max will rename the repository to match and turn on GitHub Pages, so every link in the site must stay relative.
 - Chosen by Max: the Sky style, the scrolling, the writing style, no narrator. Proposed by Claude and not confirmed: the chapter recipe, the budgets, the rule for disputed ideas.
 
@@ -104,12 +105,26 @@ The example Max approved:
 
 ### Polish
 
-English is the default, with a toggle to Polish. The Polish text is **written afresh from the same facts, chapter by chapter, and never translated line by line**, because that reads badly. Some terms sound odd in Polish; pick the one a Polish reader would actually meet, and keep a list here.
+English is the default, with a link to Polish at the top of every page, and back. The link keeps the reader's place. The Polish text was **written afresh from the same facts, chapter by chapter, and not translated line by line**, because that reads badly. Keep doing that: when an English passage changes, rewrite the Polish one so that it sounds right on its own.
 
-- Polish pages go in `pl/`, with the same file names and the same `id` on each section, and `<html lang="pl">`. They load `../sky.css`, `../scenes.js` and `../sky.js`.
-- Every English page already has a link to its Polish twin (`class="lang"`), hidden by one rule in `sky.css`. Delete that rule when `pl/` is complete. The link keeps the reader's place.
-- Still in English inside the code: `ageLabel()` in `sky.js`, and the number format in `game.status` in `scenes.js`. Choose by `document.documentElement.lang`. Polish needs three plural forms.
-- The font already has the Polish letters, in a second file that only downloads when needed.
+- Polish pages are in `pl/`, with the same file names, and the same `id`, scene and buttons on each section. Change those in both languages.
+- Speak to the reader as "ty", but avoid forms that assume a gender ("zrobiłeś", "byłbyś"). Use „ ” for quotes, and a non-breaking space after one-letter words.
+- The two friends in chapter 6 are Ania and Bartek (Ania and Ben in English).
+- The words that the code writes (the clock in the corner, the sound button) are in both languages, in `inWords()` in `sky.js` and at the top of `sound.js`.
+- The English term follows in brackets where the Polish one is less familiar.
+
+| English | Polish |
+|---|---|
+| entanglement | splątanie |
+| uncertainty principle, tunnelling | zasada nieoznaczoności, tunelowanie |
+| many worlds, pilot wave, collapse | wiele światów, fala pilotująca, kolaps |
+| strong and weak force | oddziaływanie silne i słabe |
+| fine-tuning, multiverse | precyzyjne dostrojenie, wieloświat |
+| event horizon, spaghettification | horyzont zdarzeń, spaghettifikacja |
+| wormhole, warp drive | tunel czasoprzestrzenny, napęd warp |
+| loop quantum gravity | pętlowa grawitacja kwantowa |
+| Great Filter | Wielki Filtr |
+| heat death, Big Rip, Big Crunch, vacuum decay | śmierć cieplna, Wielkie Rozdarcie, Wielki Kolaps, rozpad fałszywej próżni |
 
 ## Honesty
 
@@ -148,6 +163,7 @@ AGENTS.md
 index.html        cover and contents
 01-now.html ...   one page per chapter. The HTML is the source: edit it directly
 epilogue.html
+pl/               the same pages in Polish
 sky.css           type and layout
 sky.js            the stars: the two-slit experiment, the history of the universe, drawing, reading, turning pages
 scenes.js         every other scene, as one short function each
