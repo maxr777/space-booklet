@@ -92,7 +92,7 @@ Relaxed, clear and curious, and happy to say "nobody knows". **There is no narra
 - Full sentences that lead into each other.
 - No dramatic fragments, and no "it's not X, it's Y".
 - One everyday comparison per idea, followed through properly.
-- No maths, no hype, and no summing-up line at the end of a section.
+- No maths, and never announce that there is none (Max: "not tasteful"). No hype, and no summing-up line at the end of a section.
 - Numbers only when they're startling.
 - Don't reuse a comparison. Search the other chapters before adding one.
 - British spelling, curly quotes. Explain a technical word the first time, or avoid it.
@@ -167,7 +167,8 @@ pl/               the same pages in Polish
 sky.css           type and layout
 sky.js            the stars: the two-slit experiment, the history of the universe, drawing, reading, turning pages
 scenes.js         every other scene, as one short function each
-sound.js          the ambient sound
+sound.js          the sound button and player
+music/            the ambient tracks, and where they come from
 fonts/            Literata, with its licence
 ```
 
@@ -187,7 +188,7 @@ fonts/            Literata, with its licence
 
 ## Sound
 
-Quiet ambient sound, made in the browser with Web Audio, so there's nothing to download. It's off until the reader presses the button. Each part of the book has its own notes, in `PARTS` in `sound.js`, picked by `data-part` on the first section of the page. Nobody but Max has judged it by ear: Claude can only measure the levels and check for clicks.
+Three quiet ambient tracks by HoliznaCC0, all CC0, in `music/`. Sources and what was changed are in `music/CREDITS.txt`; any new track needs its licence checked on its source page and an entry there. The sound is off, and no track is downloaded, until the reader presses the button. The tracks play one after another in a plain `<audio>` element and carry on when the page turns. Max found the first version, made in the browser with Web Audio, crackly, so don't go back to that. Claude can't hear: it can only measure levels and look for clicks.
 
 ## Running and checking
 
