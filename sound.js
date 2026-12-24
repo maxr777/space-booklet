@@ -8,7 +8,11 @@
 	let music = null, track = 0, on = false, fade = 0, next = 0;
 
 	const button = document.createElement('button');
-	const label = () => { button.textContent = pl ? (on ? 'Dźwięk wł.' : 'Dźwięk wył.') : (on ? 'Sound on' : 'Sound off'); };
+	const label = () => { // a loudspeaker, with waves when it's on and a cross when it's off
+		button.innerHTML = `<svg viewBox="0 0 24 24" aria-hidden="true"><path class="body" d="M3 9.5v5h3.5l5 4.5V5l-5 4.5z"/><path d="${on ? 'M15 9a4.2 4.2 0 0 1 0 6M17.7 6.3a8 8 0 0 1 0 11.4' : 'M15.5 9.5l5 5M20.5 9.5l-5 5'}"/></svg>`;
+		button.title = pl ? (on ? 'Wyłącz dźwięk' : 'Włącz dźwięk') : (on ? 'Turn sound off' : 'Turn sound on');
+		button.setAttribute('aria-label', button.title);
+	};
 	button.id = 'sound'; label(); document.body.append(button);
 
 	// Fade to a level over about a second. iPhones ignore the volume, so there it just starts and stops.
