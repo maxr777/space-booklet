@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Entanglement: the test that common sense fails</title>
+<meta name="description" content="There’s a simple game that two people can win at most three times out of four, however clever they are. If they share a pair of the right particles, they win more often than that. It’s been tried, and it works.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="sky.css">
+</head>
+<body>
+<canvas id="sky" role="img" aria-label="A starry sky that rearranges itself to show what the text describes."></canvas>
+<p id="clock" aria-hidden="true"></p>
+
+<main id="text" tabindex="0">
+
+<section id="top" data-scene="sky" class="title">
+	<p class="part"><a href="index.html">Contents</a> <span>Chapter 6</span> <a class="lang" lang="pl" href="pl/06-entanglement.html">Polski</a></p>
+	<h1>Entanglement: the test that common sense fails</h1>
+	<p class="lead">There’s a simple game that two people can win at most three times out of four, however clever they are. If they share a pair of the right particles, they win more often than that. It’s been tried, and it works.</p>
+</section>
+
+<section id="the-rules" data-scene="game">
+	<h2>The rules</h2>
+	<p>Two friends, call them Ania and Ben, are put in separate rooms and can’t talk to each other. A referee flips a coin for each of them and shows each one only their own coin. Then they both have to answer yes or no.</p>
+	<p>They win if their answers match, with one exception. When both coins came up heads, they win if their answers are different. They’re allowed to plan as much as they like beforehand, but once the game starts, they’re on their own.</p>
+</section>
+
+<section id="the-best-plan-there-is" data-scene="game">
+	<h2>The best plan there is</h2>
+	<p>A decent plan is for both of them to always say yes. They’ll match every time, which is right in three cases out of four, and they’ll lose only when both coins are heads. That’s 75%.</p>
+	<p><button data-to="game">Play 1,000 rounds with a plan</button> <button data-to="gameq">Play with entangled particles</button></p>
+	<p>You can try to do better, and you can’t. Whatever they decide in advance, at least one of the four coin combinations will go against them. Hidden notes don’t help, and neither does flipping coins of their own. The 75% limit follows from only two assumptions. The first is that their answers are settled by whatever they brought into the room. The second is that nothing in one room can affect the other in time.</p>
+</section>
+
+<section id="now-give-them-each-a-particle" data-scene="gameq">
+	<h2>Now give them each a particle</h2>
+	<p>Before the game, Ania and Ben make a pair of particles together in a special joint state, and each takes one along. This is called entanglement. In the game, each of them measures their own particle, in a way that depends on their own coin, and answers with what they get.</p>
+	<p><button data-to="gameq">Play another 1,000 rounds</button> <button data-to="game">Go back to the plan</button></p>
+	<p>They now win about 85% of the time. Nothing has passed between the rooms, and each answer on its own looks like a coin toss. The two sets of answers just agree more often than any plan could manage.</p>
+</section>
+
+<section id="why-thats-so-hard-to-swallow" data-scene="pair">
+	<h2>Why that’s so hard to swallow</h2>
+	<p>The easy explanation would be that the particles agreed on their answers when they were made. If you put one glove from a pair in each of two boxes and post them to different countries, then opening one tells you at once what’s in the other, and nobody finds that strange. Einstein was fairly sure entanglement would turn out to be something like that.</p>
+	<p>In the 1960s John Bell worked out that it can’t be. Gloves are a plan made in advance, and a plan is stuck at 75%. So at least one of those two reasonable assumptions has to go. Either the results aren’t settled until they’re measured, or something about the two particles is connected in a way that takes no notice of distance.</p>
+	<p>The experiments have become very careful. In 2015 a team in Delft put the two halves 1.3 kilometres apart and did the measuring so fast that not even light could have carried a message between them in time. Common sense still lost.</p>
+</section>
+
+<section id="can-you-send-messages-with-it" data-scene="pair">
+	<h2>Can you send messages with it?</h2>
+	<p>No, and it’s a shame, because it would be very useful. Ania sees a random string of yeses and noes whatever Ben does. The pattern only shows up when they meet afterwards and compare notes, and to do that somebody has to travel or call. If there is some connection that takes no notice of distance, the universe has made sure nobody can use it to say anything.</p>
+</section>
+
+<section id="what-the-picture-leaves-out" data-scene="sky">
+	<h2>What the picture leaves out</h2>
+	<p>The rounds in the picture are drawn at random using the odds that quantum theory gives, which are about 85.4%. It isn’t a real experiment running on your phone. The real ones also have to deal with lost particles and noisy detectors, so they score a little lower than the ideal, though still above anything a plan can do.</p>
+</section>
+
+<nav id="next">
+	<p class="part">Next, chapter 7</p>
+	<a class="on" href="07-interpretations.html">So what is actually happening?</a>
+	<p class="note"><a href="05-blurry.html">Previous chapter</a> <a href="index.html">Contents</a></p>
+</nav>
+
+</main>
+<script src="scenes.js"></script>
+<script src="sky.js"></script>
+</body>
+</html>

@@ -1,0 +1,57 @@
+/* Sky: nothing but text and stars. The stars show what the text is about. */
+@font-face { font-family: Literata; src: url(fonts/literata-latin-wght-normal.woff2) format("woff2"); font-weight: 200 900; font-display: swap; }
+/* the extra letters Polish needs, only downloaded when a page uses one */
+@font-face { font-family: Literata; src: url(fonts/literata-latin-ext-wght-normal.woff2) format("woff2"); font-weight: 200 900; font-display: swap; unicode-range: U+0100-02BA, U+1E00-1E9F, U+20A0-20AB, U+2113; }
+
+:root { color-scheme: dark; --ink: #08090c; --bone: #ebe8e0; --quiet: #aeb0b2; --warm: #ffc98a; }
+* { box-sizing: border-box; min-width: 0; }
+html, body { height: 100%; margin: 0; background: var(--ink); overflow: hidden; }
+body { color: var(--bone); font: 19px/1.62 Literata, Georgia, serif; }
+#sky { position: fixed; inset: 0; width: 100%; height: 100%; }
+#text { position: fixed; inset: 0; overflow-y: auto; outline: 0; padding: 0 max(6vw, 24px) 34vh; }
+
+section { width: 40vw; max-width: 540px; padding-top: 34vh; text-wrap: pretty; }
+h1, h2, h3, p { margin: 0; }
+h1 { font-size: clamp(38px, 5.2vw, 66px); line-height: 1.04; font-weight: 500; letter-spacing: -.02em; text-wrap: balance; }
+h2 { font-size: 30px; line-height: 1.15; font-weight: 500; margin-bottom: 16px; }
+h3 { font-size: 20px; line-height: 1.3; font-weight: 600; margin: 28px 0 8px; }
+p + p { margin-top: 1em; }
+.title { min-height: 100vh; display: flex; flex-direction: column; justify-content: center; padding-top: 0; }
+.far { padding-top: 110vh; } /* room for the big changes to play out as you scroll */
+.part { color: var(--warm); margin-bottom: 12px; }
+.lead { font-size: 21px; line-height: 1.5; margin-top: 20px; }
+a { color: inherit; text-decoration-color: #ffc98a80; text-underline-offset: .2em; }
+a:hover { text-decoration-color: var(--warm); }
+.part a, .note a { display: inline-block; padding: 10px 0; }
+.part > * + *, .note a + a { margin-left: 18px; }
+.lang { display: none !important; } /* shown once the Polish pages exist */
+nav { width: 40vw; max-width: 540px; padding-top: 26vh; }
+nav .on { display: block; font-size: 30px; line-height: 1.2; font-weight: 500; padding: 4px 0 20px; text-wrap: balance; }
+.title .on { display: inline-block; margin-top: 24px; font-size: 21px; padding: 10px 0; }
+.contents h2 { font-size: 22px; margin: 44px 0 6px; }
+.contents ol { margin: 0; padding: 0 0 0 34px; }
+.contents li::marker { color: var(--quiet); font-size: 16px; }
+.contents li { padding: 8px 0; line-height: 1.35; }
+.contents a { padding: 9px 0; } /* tall enough for a thumb */
+.contents small { font-size: 15px; color: var(--quiet); margin-left: 6px; }
+.note { font-size: 16px; line-height: 1.55; color: var(--quiet); }
+
+button { font: inherit; font-size: 17px; line-height: 1.2; color: var(--bone); background: #ffffff14; border: 0; border-radius: 24px; min-height: 46px; padding: 8px 20px; margin: 4px 8px 4px 0; cursor: pointer; touch-action: manipulation; }
+button:hover { background: #ffffff2a; }
+button[aria-pressed=true] { background: var(--bone); color: var(--ink); }
+button:focus-visible, a:focus-visible { outline: 2px solid var(--warm); outline-offset: 3px; }
+
+#clock { position: fixed; z-index: 1; right: max(6vw, 24px); top: 28px; font-size: 18px; color: var(--warm); text-shadow: 0 0 5px var(--ink), 0 0 12px var(--ink); opacity: 0; transition: opacity .8s; pointer-events: none; }
+#clock.on { opacity: 1; }
+
+/* small screens: the sky keeps the top, the words scroll below it */
+@media (max-width: 819px) {
+	body { font-size: 18px; }
+	#text { padding-block: 0 22vh; mask-image: linear-gradient(transparent 43%, #000 51%); -webkit-mask-image: linear-gradient(transparent 43%, #000 51%); }
+	section, nav { width: auto; max-width: 600px; margin-inline: auto; padding-top: 40vh; }
+	.far { padding-top: 100vh; }
+	.title { min-height: 100vh; justify-content: flex-start; padding-top: 53vh; }
+	.title .on { margin-top: 10px; }
+	#clock { top: 12px; right: 20px; font-size: 16px; }
+}
+@media (prefers-reduced-motion: reduce) { #clock { transition: none; } }

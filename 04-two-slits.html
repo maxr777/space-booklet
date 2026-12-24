@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>One particle, two slits</title>
+<meta name="description" content="When you walk from the sofa to the fridge, you take one route. Electrons don’t seem to stick to that rule, and all it takes to catch them out is a wall with two slits in it.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="sky.css">
+</head>
+<body>
+<canvas id="sky" role="img" aria-label="A starry sky that rearranges itself to show what the text describes."></canvas>
+<p id="clock" aria-hidden="true"></p>
+
+<main id="text" tabindex="0">
+
+<section id="top" data-scene="sky" class="title">
+	<p class="part"><a href="index.html">Contents</a> <span>Chapter 4</span> <a class="lang" lang="pl" href="pl/04-two-slits.html">Polski</a></p>
+	<h1>One particle, two slits</h1>
+	<p class="lead">When you walk from the sofa to the fridge, you take one route. Electrons don’t seem to stick to that rule, and all it takes to catch them out is a wall with two slits in it.</p>
+</section>
+
+<section id="start-with-something-normal" data-scene="balls" data-n="160">
+	<h2>Start with something normal</h2>
+	<p>Say you’ve got a wall with two slits in it and a screen behind that. In the picture you’re looking down on the wall, and the screen is tipped up so you can see its face. You stand at the bottom and throw wet tennis balls at the wall, with terrible aim.</p>
+	<p>Most of them bounce off. A few make it through and leave a wet mark on the screen, and after a while you’ve got two stripes of marks, one for each slit. Every ball went through one slit or the other, and it made no difference to the ball that there was a second one.</p>
+</section>
+
+<section id="now-do-it-with-electrons" data-scene="both" data-n="1">
+	<h2>Now do it with electrons</h2>
+	<p>Electrons are the tiny particles that move through a wire when you switch a lamp on. Swap the tennis balls for those, shrink the slits to match, and fire one.</p>
+	<p>It leaves a single dot on the screen, like a ball would. You never get a smudge, or half a dot in two places, so at this point you’d be forgiven for thinking an electron is just a very small tennis ball.</p>
+	<p><button data-fire="1">Fire another</button></p>
+	<p>Fire a few more if you like, and then have a guess at what the screen will look like after a few thousand.</p>
+</section>
+
+<section id="too-many-stripes" data-scene="both" data-n="3400">
+	<h2>Too many stripes</h2>
+	<p>You get a whole row of stripes, with gaps where almost no electrons land. Two slits should give you two stripes, so something odd is going on.</p>
+	<p>Patterns like this do turn up elsewhere, and they turn up with waves. Picture dropping two stones in a pond, side by side. The two sets of ripples run into each other, and where two high points meet, the water goes extra high. Where a high point meets a low point they cancel out, and the water barely moves. If you laid a row of corks across the pond, some would bob like mad and the ones in between would sit almost still.</p>
+	<p>Our two slits are the two stones, and the stripes are where the corks are bobbing. So it looks like something wavy comes through both slits and overlaps on the other side.</p>
+	<p>The trouble is that we fired the electrons one at a time. A pond has loads of water in it, all pushing on itself. Here each electron had the place to itself, made its one dot, and was finished before the next one set off. The dots still end up in a pattern that only makes sense if both slits were involved every time.</p>
+	<p class="note">People have actually done this. In 1989 a team at Hitachi fired electrons so sparsely that there were never two in the machine together. After 20 minutes they had about 60,000 dots, and the dots made stripes. They split the beam with a thin charged wire, which does the same job as two slits.</p>
+</section>
+
+<section id="block-one-of-the-slits" data-scene="covered" data-n="3400">
+	<h2>Block one of the slits</h2>
+	<p>This is where it gets properly strange. Pick one of the gaps between the stripes, where almost nothing was landing, and then cover one slit. Electrons start turning up in the gap.</p>
+	<p><button data-to="both">Open it</button> <button data-to="covered">Cover it</button></p>
+	<p>Imagine a bar with two doors, and a table inside that’s always empty. You lock one of the doors, and people start sitting at that table. Each of them only needs one door to get in, so you’d really like to know what the other door had to do with it.</p>
+	<p>With the pond it makes sense, because that table is a spot where the two sets of ripples cancel. Take one stone away and there’s nothing left to cancel with. It’s a lot harder to square with an electron that only ever makes one dot.</p>
+</section>
+
+<section id="try-to-catch-it" data-scene="watched" data-n="3400">
+	<h2>Try to catch it</h2>
+	<p>The obvious next move is to put a detector at each slit and see which one the electron goes through. That works fine. You always find it at one slit, and you never find half of it at each. But have a look at the screen while you’re doing it, because the stripes have gone.</p>
+	<p><button data-to="both">Remove the detectors</button> <button data-to="watched">Put them back</button></p>
+	<p>It’s tempting to say the electron knows it’s being watched, but nobody has to be watching. A stray air molecule that got nudged as the electron went by would do, because that nudge is a record of which slit it used. Once a record like that exists anywhere, the stripes go, even if no one ever reads it.</p>
+</section>
+
+<section id="so-whats-going-on" data-scene="both" data-n="3400">
+	<h2>So what’s going on?</h2>
+	<p>The best theory we have says a wave goes through both slits. The wave tells you how likely you are to find the electron in each spot, a bit like a weather map showing the chance of rain. Where the two halves of the wave add up you’ll probably get a dot, and where they cancel there’s no chance of one.</p>
+	<p>The weather map only gets you so far, though. Real rain is either falling or it isn’t, whether or not you’ve looked out of the window, and the map is just our best guess. With the electron, nobody knows if there’s a real answer hiding underneath. Physicists have been arguing for about a hundred years over what it’s up to before it lands, and they’re still at it.</p>
+	<h3>What the picture leaves out</h3>
+	<p>The ripples are there to help you see the idea. Nobody has ever photographed them, and the dots are all anyone really gets to see. Everything is also squashed to fit your screen, because real slits are far too small to see and the real screen sits much further back. When people say the electron goes through both slits, it’s the wave they’re talking about, and no one has ever found one electron in two places. The maths deciding where each dot lands is the real thing.</p>
+</section>
+
+<nav id="next">
+	<p class="part">Next, chapter 5</p>
+	<a class="on" href="05-blurry.html">The universe is blurry</a>
+	<p class="note"><a href="03-falling.html">Previous chapter</a> <a href="index.html">Contents</a></p>
+</nav>
+
+</main>
+<script src="scenes.js"></script>
+<script src="sky.js"></script>
+</body>
+</html>
