@@ -1,11 +1,10 @@
 // Quiet background music. It stays off until the reader turns it on, and nothing is downloaded before that.
-// The tracks play one after another, with a pause in between. Where they come from: music/CREDITS.txt
+// The track starts again after a pause. Where it comes from: music/CREDITS.txt
 {
-	const TRACKS = ['cosmic-waves.mp3', 'too-brief-a-time.mp3', 'meditation-6.mp3'];
-	const LOUD = 1, PAUSE = 4; // the files are quiet already; PAUSE: seconds of quiet between tracks
-	const folder = new URL('music/', document.currentScript.src);
+	const LOUD = 1, PAUSE = 4; // the file is quiet already; PAUSE: seconds of quiet before it starts again
+	const track = new URL('music/end-of-winter.mp3', document.currentScript.src);
 	const pl = document.documentElement.lang === 'pl';
-	let music = null, track = 0, on = false, fade = 0, next = 0;
+	let music = null, on = false, fade = 0, next = 0;
 
 	const button = document.createElement('button');
 	const label = () => { // a loudspeaker, with waves when it's on and a cross when it's off
@@ -31,9 +30,8 @@
 		on = to; label(); clearTimeout(next);
 		try { localStorage.setItem('sound', on ? 'on' : 'off'); } catch {} // only a convenience
 		if (on && !music) {
-			music = new Audio(new URL(TRACKS[track], folder)); music.volume = 0;
+			music = new Audio(track); music.volume = 0;
 			music.addEventListener('ended', () => {
-				track = (track + 1)%TRACKS.length; music.src = new URL(TRACKS[track], folder);
 				next = setTimeout(() => { if (on && !document.hidden) play(); }, PAUSE*1000);
 			});
 		}

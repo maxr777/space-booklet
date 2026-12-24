@@ -1,12 +1,6 @@
-All music is by HoliznaCC0, from the album "Space - Sleep - Meditation" on the Free Music Archive:
-https://freemusicarchive.org/music/holiznacc0/space-sleep-meditation/
+end-of-winter.mp3     "End of Winter" by Rest You Sleeping Giant, from the album "Songs for a Sad Guitar"
+                      https://freemusicarchive.org/music/Rest_You_Sleeping_Giant/Songs_for_a_Sad_Guitar/Rest_You_Sleeping_Giant_-_Songs_for_a_Sad_Guitar_-_07_End_of_Winter/
 
-cosmic-waves.mp3      "Cosmic Waves", minutes 1 to 6
-                      https://freemusicarchive.org/music/holiznacc0/space-sleep-meditation/cosmic-waves/
-too-brief-a-time.mp3  "Too Brief A Time To Be Anything", minutes 3 to 8
-                      https://freemusicarchive.org/music/holiznacc0/space-sleep-meditation/too-brief-a-time-to-be-anything/
-meditation-6.mp3      "20 Minute Meditation 6", minutes 1 to 6
-                      https://freemusicarchive.org/music/holiznacc0/space-sleep-meditation/20-minute-meditation-6/
-
-Licence: CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/ (checked on each page on 24 December 2026).
-No credit is required. Changes: cut to five minutes, made quieter, faded in and out, saved at 96 kbit/s.
+Licence: CC BY 4.0, https://creativecommons.org/licenses/by/4.0/ (checked on that page on 24 December 2026).
+A credit is required: it's at the bottom of the contents, in both languages.
+Changes: made louder, faded in and out, saved at 96 kbit/s.

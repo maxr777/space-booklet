@@ -9,7 +9,7 @@ Max's friends: curious adults with no physics background, at home on phones and 
 ## Status
 
 - The whole book is written in English: 26 chapters, an epilogue and a contents page, all with their sky scenes.
-- Max skimmed the English and liked it. The Polish version is written too, and nobody but Claude has read it yet.
+- Max skimmed the English and liked it. Max found the first Polish version a bit odd in places, so it was reread and rewritten where it sounded translated. Max left the judgement on that to Claude.
 - **Next:** whatever Max and the friends who read it want changed, in either language.
 - **Open:** the book's name. "Stranger than it looks" on the cover is a placeholder by Claude. Max will rename the repository to match and turn on GitHub Pages, so every link in the site must stay relative.
 - Chosen by Max: the Sky style, the scrolling, the writing style, no narrator. Proposed by Claude and not confirmed: the chapter recipe, the budgets, the rule for disputed ideas.
@@ -111,6 +111,7 @@ English is the default, with a link to Polish at the top of every page, and back
 - Speak to the reader as "ty", but avoid forms that assume a gender ("zrobiłeś", "byłbyś"). Use „ ” for quotes, and a non-breaking space after one-letter words.
 - The two friends in chapter 6 are Ania and Bartek (Ania and Ben in English).
 - The words that the code writes (the clock in the corner, the sound button) are in both languages, in `inWords()` in `sky.js` and at the top of `sound.js`.
+- Read a finished chapter in Polish alone, without the English beside it. Rewrite idioms and headings that only make sense in English. A few settled choices: particles are "drgania pól", not "zmarszczki na polach"; "zmarszczki" is only for ripples in space; the closing heading is "Co obrazek upraszcza".
 - The English term follows in brackets where the Polish one is less familiar.
 
 | English | Polish |
@@ -168,7 +169,7 @@ sky.css           type and layout
 sky.js            the stars: the two-slit experiment, the history of the universe, drawing, reading, turning pages
 scenes.js         every other scene, as one short function each
 sound.js          the sound button and player
-music/            the ambient tracks, and where they come from
+music/            the ambient track, and where it comes from
 fonts/            Literata, with its licence
 ```
 
@@ -188,7 +189,7 @@ fonts/            Literata, with its licence
 
 ## Sound
 
-Three quiet ambient tracks by HoliznaCC0, all CC0, in `music/`. Sources and what was changed are in `music/CREDITS.txt`; any new track needs its licence checked on its source page and an entry there. The sound is off, and no track is downloaded, until the reader presses the button. The tracks play one after another in a plain `<audio>` element and carry on when the page turns. Max found the first version, made in the browser with Web Audio, crackly, so don't go back to that. Claude can't hear: it can only measure levels and look for clicks.
+One quiet ambient track, picked by Max from six: "End of Winter" by Rest You Sleeping Giant, CC BY 4.0, in `music/`. The licence requires a credit, which is at the bottom of the contents in both languages. Details are in `music/CREDITS.txt`; any new track needs its licence checked on its source page and an entry there. The sound is off, and the track isn't downloaded, until the reader presses the loudspeaker button. It plays in a plain `<audio>` element, carries on when the page turns, and starts again after a pause. Already turned down: a version made in the browser with Web Audio (it crackled) and synth music by HoliznaCC0 (too intense). Claude can't hear: it can only measure levels and look for clicks.
 
 ## Running and checking
 

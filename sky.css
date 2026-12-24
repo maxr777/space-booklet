@@ -46,6 +46,7 @@ button:focus-visible, a:focus-visible { outline: 2px solid var(--warm); outline-
 
 #sound { position: fixed; z-index: 1; right: max(6vw, 24px); bottom: 20px; margin: 0; padding: 11px; width: 46px; height: 46px; color: var(--quiet); }
 #sound svg { display: block; width: 24px; height: 24px; fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
+.credit { font-size: 16px; line-height: 1.5; color: var(--quiet); margin-top: 28px !important; }
 #sound .body { fill: currentColor; }
 
 /* small screens: the sky keeps the top, the words scroll below it */
