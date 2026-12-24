@@ -411,7 +411,7 @@
 
 	function follow(e, link) {
 		if (link.classList.contains('lang')) { if (current) link.hash = current.id; return; } // same section, other language
-		if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || link.origin !== location.origin || !link.pathname.endsWith('.html') || location.protocol === 'file:') return;
+		if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || link.origin !== new URL(document.baseURI).origin || !link.pathname.endsWith('.html') || location.protocol === 'file:') return;
 		e.preventDefault(); turnTo(link.href, true);
 	}
 	async function turnTo(url, forward, top = 0) {
