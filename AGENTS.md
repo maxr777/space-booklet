@@ -175,19 +175,29 @@ Before calling a change done, look at it at 1280 px and about 360 px wide, use e
 
 ## Sources
 
-Looked up while writing. Anything in the text that isn't covered here came from general knowledge and a sanity check of the arithmetic, so check it before relying on it.
+Most of the names, dates, numbers and experiments were looked up, mainly on the pages below. If a claim has no source here, it came from general knowledge. Broad textbook explanations (why a clock runs slow, what a field is) were not looked up one by one. Simple sums were redone: the Andromeda "now", the steel rod, the year of days, the grains of sand, the football pitch, the card shuffle.
 
-- Chapter 3: GPS clocks, 38 microseconds a day: https://www.nist.gov/blogs/taking-measure/putting-einstein-test-worlds-most-accurate-clocks. Clocks one millimetre apart: https://www.nist.gov/node/1693351. The Earth's core is 2.5 years younger: https://arxiv.org/abs/1604.05507
+- Chapter 1: Andromeda, days apart: https://en.wikipedia.org/wiki/Rietdijk%E2%80%93Putnam_argument
+- Chapters 2 and 14: the 2017 neutron star crash. Gravity and light 1.74 seconds apart: https://arxiv.org/abs/1710.05834. About ten Earth masses of gold and platinum: https://en.wikipedia.org/wiki/GW170817
+- Chapter 3: GPS clocks, 38 microseconds a day: https://www.nist.gov/blogs/taking-measure/putting-einstein-test-worlds-most-accurate-clocks. Clocks one millimetre apart: https://www.nist.gov/node/1693351. The Earth's core is 2.5 years younger: https://arxiv.org/abs/1604.05507. Hammer and feather: https://nssdc.gsfc.nasa.gov/planetary/lunar/apollo_15_feather_drop.html. The 1919 eclipse: https://en.wikipedia.org/wiki/Eddington_experiment
 - Chapter 4: Hitachi, 1989: https://physicsworld.com/a/the-double-slit-experiment/
-- Chapter 6: the 75% and 85% limits: https://en.wikipedia.org/wiki/CHSH_inequality
+- Chapter 5: tunnelling in the Sun and in memory chips: https://en.wikipedia.org/wiki/Quantum_tunnelling
+- Chapter 6: the 75% and 85% limits: https://en.wikipedia.org/wiki/CHSH_inequality. Delft, 2015: https://arxiv.org/abs/1508.05949
+- Chapter 7: which picture physicists prefer (textbook version 36%, 2025 survey): https://thequantuminsider.com/2025/08/02/a-century-into-quantum-mechanics-physicists-still-cant-agree-what-it-means-nature-survey-shows/. Everett: https://en.wikipedia.org/wiki/Many-worlds_interpretation. Collapse as a physical process: https://en.wikipedia.org/wiki/Objective-collapse_theory
 - Chapter 8: where a proton's mass comes from: https://www.sciencenews.org/article/proton-mass-quarks-calculation
-- Chapters 2 and 14: the 2017 neutron star crash, gravity and light 1.74 seconds apart: https://arxiv.org/abs/1710.05834
+- Chapter 9: the two plates, including the doubt about what they prove: https://en.wikipedia.org/wiki/Casimir_effect. The worst guess (50 to 122 digits out): https://en.wikipedia.org/wiki/Cosmological_constant_problem
 - Chapter 10: early universe: https://www.esa.int/Science_Exploration/Space_Science/Cosmic_eras. Age: https://lambda.gsfc.nasa.gov/education/graphic_history/age.html. Size: https://en.wikipedia.org/wiki/Observable_universe
-- Chapter 12: when the forces split: https://en.wikipedia.org/wiki/Chronology_of_the_universe
-- Chapter 13: LHCb, 2025: https://home.cern/news/news/physics/new-piece-matter-antimatter-puzzle
-- Chapter 14: the Sun's age. The book says 4.6 billion years; NASA's Space Place says about 4.5.
-- Chapter 15: hints that dark energy is weakening, unconfirmed as of late 2026. **This one will date; check it again now and then:** https://orbitalrecord.com/topics/dark-energy/is-dark-energy-weakening
-- Chapter 18: how long black holes last: https://en.wikipedia.org/wiki/Hawking_radiation
-- Chapter 23: Great Filter: https://en.wikipedia.org/wiki/Great_Filter. The 2018 Oxford paper: https://arxiv.org/abs/1806.02404
-- Chapter 25: vacuum decay: https://www.quantamagazine.org (22 July 2024)
-- Chapter 26: last stars and last black holes: PBS NOVA, "A trip to the deep future"
+- Chapter 11: https://en.wikipedia.org/wiki/Cosmic_inflation. The 2014 claim that was dust: https://en.wikipedia.org/wiki/BICEP_and_Keck_Array
+- Chapter 12: when the forces split: https://en.wikipedia.org/wiki/Chronology_of_the_universe. The two that were caught: https://en.wikipedia.org/wiki/Electroweak_interaction. Waiting for a proton: https://en.wikipedia.org/wiki/Proton_decay
+- Chapter 13: one left per billion: https://home.cern/about/physics/search-antimatter. LHCb, 2025: https://home.cern/news/news/physics/new-piece-matter-antimatter-puzzle. Bananas: https://symmetrymagazine.org/2009/07/23/antimatter-from-bananas. No regions of antimatter: https://en.wikipedia.org/wiki/Baryon_asymmetry
+- Chapter 14: which stars made what: https://news.osu.edu/the-stuff-of-the-universe-keeps-changing/. The Solar System is 4.57 billion years old: https://en.wikipedia.org/wiki/Formation_and_evolution_of_the_Solar_System
+- Chapter 15: Rubin and Ford: https://www.aps.org/apsnews/2023/05/vera-rubin-paper-dark-matter. Dark energy: https://en.wikipedia.org/wiki/Dark_energy. Hints that it's weakening, unconfirmed as of late 2026. **This one will date; check it now and then:** https://orbitalrecord.com/topics/dark-energy/is-dark-energy-weakening
+- Chapter 16: the dials: https://en.wikipedia.org/wiki/Fine-tuned_universe. Weinberg's guess against the real value: https://ar5iv.arxiv.org/html/astro-ph/0407586. Hawking's South Pole: https://www.quantamagazine.org/physicists-debate-hawkings-idea-that-the-universe-had-no-beginning-20190606/
+- Chapter 17: Einstein's doubts: https://www.history.com/articles/black-holes-albert-einstein-theory-relativity-space-time. Our own black hole: https://en.wikipedia.org/wiki/Sagittarius_A*
+- Chapter 18: how long black holes last: https://en.wikipedia.org/wiki/Hawking_radiation. The bet: https://en.wikipedia.org/wiki/Thorne%E2%80%93Hawking%E2%80%93Preskill_bet. The puzzle: https://en.wikipedia.org/wiki/Black_hole_information_paradox. Sound in cold gas: https://www.snexplores.org/article/escape-lab-built-black-hole
+- Chapter 19: https://en.wikipedia.org/wiki/Wormhole and https://en.wikipedia.org/wiki/Alcubierre_drive. The party: https://en.wikipedia.org/wiki/Hawking%27s_time_traveller_party
+- Chapters 20 and 21: https://en.wikipedia.org/wiki/String_theory, https://en.wikipedia.org/wiki/Planck_units, https://en.wikipedia.org/wiki/Holographic_principle, https://en.wikipedia.org/wiki/AdS/CFT_correspondence
+- Chapter 22: Fermi's lunch, pieced together from people's memories: https://www.physics.unlv.edu/~jeffery/astro/astronomer/enrico_fermi_question.txt. The hot tub: https://www.sciencenews.org/article/only-small-fraction-space-searched-aliens. The microwave oven: https://arxiv.org/abs/1504.02165
+- Chapter 23: Great Filter: https://en.wikipedia.org/wiki/Great_Filter. The 2018 Oxford paper: https://arxiv.org/abs/1806.02404. Complicated cells: https://en.wikipedia.org/wiki/Eukaryogenesis. Oxygen: https://en.wikipedia.org/wiki/Great_Oxidation_Event
+- Chapter 25: the rip, 200 billion years away or more: https://en.wikipedia.org/wiki/Big_Rip. Vacuum decay: https://www.quantamagazine.org (22 July 2024)
+- Chapter 26: https://en.wikipedia.org/wiki/Future_of_an_expanding_universe and https://en.wikipedia.org/wiki/Boltzmann_brain
