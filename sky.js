@@ -135,8 +135,10 @@
 	const lab = s => s === 'balls' || s === 'both' || s === 'covered' || s === 'watched';
 
 	function resize() {
-		W = innerWidth; H = innerHeight; dpr = Math.min(devicePixelRatio || 1, 2); narrow = W < 820; big = narrow ? 1.05 : Math.min(1.7, W/900);
-		canvas.width = W*dpr; canvas.height = H*dpr;
+		W = innerWidth; H = innerHeight; dpr = devicePixelRatio || 1; narrow = W < 820; big = narrow ? 1.05 : Math.min(1.7, W/900);
+		canvas.width = Math.round(W*dpr); canvas.height = Math.round(H*dpr);
+		// One canvas pixel for each screen pixel, or the browser stretches the picture and blurs it.
+		canvas.style.width = canvas.width/dpr + 'px'; canvas.style.height = canvas.height/dpr + 'px';
 		if (narrow) { fx = W*0.05; fw = W*0.9; fy = H*0.05; fh = H*0.37; }
 		else { const left = Math.max(W*0.06, 24) + Math.min(W*0.4, 540) + W*0.04; fx = left; fw = W*0.96 - left; fy = H*0.08; fh = H*0.8; }
 		unit = Math.min(fw, fh)/2; sw = Math.min(fw, fh*1.25, 700); sx = fx + fw/2; screenH = fh*0.46; wallY = fy + fh*0.9;
@@ -270,7 +272,7 @@
 	function frame(ms) {
 		requestAnimationFrame(frame);
 		const dt = Math.min(0.05, (ms - last)/1000), t = calm.matches ? 0 : ms/1000; last = ms; now = t;
-		if (innerWidth !== W || innerHeight !== H) resize();
+		if (innerWidth !== W || innerHeight !== H || devicePixelRatio !== dpr) resize();
 		const still = calm.matches;
 		if (scene === 'history') followScroll(dt, still);
 		else { tight = 0; zoom = 1; heat = Math.max(0, heat - dt*2); }
@@ -294,6 +296,7 @@
 		const inLab = lab(scene), column = narrow ? 0 : inLab ? fx - W*0.02 : fx + 90, lower = narrow ? H*0.44 : H + 9;
 		// History sticks closely to the scroll. Give the points a moment to gather when it starts.
 		settle += dt; const hold = scene === 'history' ? Math.min(45, settle*18) : act ? Math.min(40, Math.max(0, settle - 0.4)*22) : 0;
+		g.setTransform(1, 0, 0, 1, 0, 0); // the stars are drawn in screen pixels
 		for (let tint = 0; tint < 5; tint++) {
 			g.fillStyle = mix(ink[tint], HOT[tint], heat);
 			for (let i = tint; i < N; i += 5) {
@@ -320,10 +323,13 @@
 				if (v < 0.02 || px < -4 || px > W + 4 || py < -4 || py > H + 4) continue;
 				const s = (size[i] + 0.35 + heat*0.7*zoom)*big*(1 - 0.5*tight) + extra;
 				g.globalAlpha = v > 1 ? 1 : v;
-				if (s < 1.7) g.fillRect(px - s/2, py - s/2, s, s);
-				else { g.beginPath(); g.arc(px, py, s*0.6, 0, 7); g.fill(); }
+				// Sharp stars: a whole number of screen pixels wide, and lined up with them.
+				const wide = Math.max(1, Math.round((s < 1.7 ? s : s*1.2)*dpr)), left = Math.round(px*dpr - wide/2), top = Math.round(py*dpr - wide/2);
+				if (wide < 3) g.fillRect(left, top, wide, wide);
+				else { g.beginPath(); g.arc(left + wide/2, top + wide/2, wide/2, 0, 7); g.fill(); }
 			}
 		}
+		g.setTransform(dpr, 0, 0, dpr, 0, 0);
 		if (act?.over) { g.globalAlpha = Math.min(1, settle); act.over(g, since, v => fx + fw/2 + v*unit, v => fy + fh/2 + v*unit); }
 		if (scene === 'watched') for (const k of [0, 1]) { // two detectors; the one that clicked is lit
 			const px = sx + (GAPS[k] + (k ? 1 : -1)*(GAP_W/2 + 0.03))*sw, py = wallY - 13, lit = seen === k && count ? Math.max(0.45, 1.3 - seenAge) : 0;

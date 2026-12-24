@@ -151,6 +151,7 @@ epilogue.html
 sky.css           type and layout
 sky.js            the stars: the two-slit experiment, the history of the universe, drawing, reading, turning pages
 scenes.js         every other scene, as one short function each
+sound.js          the ambient sound
 fonts/            Literata, with its licence
 ```
 
@@ -164,8 +165,13 @@ fonts/            Literata, with its licence
 - Links between chapters are plain links. When the page comes from a server, `turnTo()` swaps the text in place, so the sky carries over. From a disk it just loads the next page.
 - On wide screens the scene sits to the right of the text, on phones above it. Points behind the words are dimmed.
 - With reduced motion, a scene shows one still moment, listed at the end of `scenes.js`.
+- Stars are drawn a whole number of screen pixels wide and lined up with the pixels, on a canvas with exactly one pixel per screen pixel. Max likes really sharp graphics, so keep it that way.
 - Stars are plain points in real star colours. No halos or glows around them: Max found they didn't look like a real sky.
 - The Big Bang: the sky shrinks to a speck, then we go into the speck until it fills the screen. The speck is only the part of the universe we can see, and the text has to say so, because a dot exploding into empty space is the exact misconception the chapter is about.
+
+## Sound
+
+Quiet ambient sound, made in the browser with Web Audio, so there's nothing to download. It's off until the reader presses the button. Each part of the book has its own notes, in `PARTS` in `sound.js`, picked by `data-part` on the first section of the page. Nobody but Max has judged it by ear: Claude can only measure the levels and check for clicks.
 
 ## Running and checking
 

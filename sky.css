@@ -44,6 +44,8 @@ button:focus-visible, a:focus-visible { outline: 2px solid var(--warm); outline-
 #clock { position: fixed; z-index: 1; right: max(6vw, 24px); top: 28px; font-size: 18px; color: var(--warm); text-shadow: 0 0 5px var(--ink), 0 0 12px var(--ink); opacity: 0; transition: opacity .8s; pointer-events: none; }
 #clock.on { opacity: 1; }
 
+#sound { position: fixed; z-index: 1; right: max(6vw, 24px); bottom: 20px; margin: 0; font-size: 16px; color: var(--quiet); }
+
 /* small screens: the sky keeps the top, the words scroll below it */
 @media (max-width: 819px) {
 	body { font-size: 18px; }
@@ -53,5 +55,6 @@ button:focus-visible, a:focus-visible { outline: 2px solid var(--warm); outline-
 	.title { min-height: 100vh; justify-content: flex-start; padding-top: 53vh; }
 	.title .on { margin-top: 10px; }
 	#clock { top: 12px; right: 20px; font-size: 16px; }
+	#sound { inset: 8px auto auto 16px; padding: 8px 16px; }
 }
 @media (prefers-reduced-motion: reduce) { #clock { transition: none; } }
